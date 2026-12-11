@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795855002300,
+  "lastUpdate": 1797018247250,
   "repoUrl": "https://github.com/ken-matsui/dotfiles",
   "entries": {
     "Neovim Benchmark": [
@@ -5683,6 +5683,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "Neovim Total Average Startup Time",
             "value": 10.9662,
+            "unit": "msec"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26405363+ken-matsui@users.noreply.github.com",
+            "name": "Ken Matsui",
+            "username": "ken-matsui"
+          },
+          "committer": {
+            "email": "26405363+ken-matsui@users.noreply.github.com",
+            "name": "Ken Matsui",
+            "username": "ken-matsui"
+          },
+          "distinct": true,
+          "id": "31cc4063da1d95e2c21f8f09597b8bd9051bb245",
+          "message": "brew: rename balenaetcher to etcher",
+          "timestamp": "2026-12-11T14:43:22-05:00",
+          "tree_id": "7a4ef3cfb9a7a9e9e5dedbe1bd70c90a8cebc468",
+          "url": "https://github.com/ken-matsui/dotfiles/commit/31cc4063da1d95e2c21f8f09597b8bd9051bb245"
+        },
+        "date": 1797018246320,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Neovim Total Average Startup Time",
+            "value": 7.8371,
             "unit": "msec"
           }
         ]

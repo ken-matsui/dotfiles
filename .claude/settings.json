@@ -12,7 +12,9 @@
   },
   "permissions": {
     "deny": [
-      "Edit(~/.ssh/**)"
+      "Edit(~/.ssh/**)",
+      "Edit(~/.claude/codex-disabled)",
+      "Edit(~/.claude/projects/*/*/subagents/**)"
     ]
   },
   "model": "claude-mythos-5-2",

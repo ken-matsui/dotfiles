@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797998470996,
+  "lastUpdate": 1797998645710,
   "repoUrl": "https://github.com/ken-matsui/dotfiles",
   "entries": {
     "Neovim Benchmark": [
@@ -5799,6 +5799,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "Neovim Total Average Startup Time",
             "value": 9.2343,
+            "unit": "msec"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26405363+ken-matsui@users.noreply.github.com",
+            "name": "Ken Matsui",
+            "username": "ken-matsui"
+          },
+          "committer": {
+            "email": "26405363+ken-matsui@users.noreply.github.com",
+            "name": "Ken Matsui",
+            "username": "ken-matsui"
+          },
+          "distinct": true,
+          "id": "df05c26dad1741bba1709680f07f09480e193b81",
+          "message": "claude: update ponytail options",
+          "timestamp": "2026-12-22T23:03:21-05:00",
+          "tree_id": "6ee09ff3b78456ceae5795b196da316cbcea38c3",
+          "url": "https://github.com/ken-matsui/dotfiles/commit/df05c26dad1741bba1709680f07f09480e193b81"
+        },
+        "date": 1797998644804,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Neovim Total Average Startup Time",
+            "value": 9.3194,
             "unit": "msec"
           }
         ]

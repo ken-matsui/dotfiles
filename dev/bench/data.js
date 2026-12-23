@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797998387332,
+  "lastUpdate": 1797998419587,
   "repoUrl": "https://github.com/ken-matsui/dotfiles",
   "entries": {
     "Neovim Benchmark": [
@@ -5741,6 +5741,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "Neovim Total Average Startup Time",
             "value": 10.0459,
+            "unit": "msec"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26405363+ken-matsui@users.noreply.github.com",
+            "name": "Ken Matsui",
+            "username": "ken-matsui"
+          },
+          "committer": {
+            "email": "26405363+ken-matsui@users.noreply.github.com",
+            "name": "Ken Matsui",
+            "username": "ken-matsui"
+          },
+          "distinct": true,
+          "id": "4f438b8bb55d74d1e0b214facefb2a47de5d4f63",
+          "message": "claude: use opus 5.6 instead of mythos 5.2",
+          "timestamp": "2026-12-22T22:59:38-05:00",
+          "tree_id": "00314c62d4e4e10b7750bedef0ac498b36b7b4f3",
+          "url": "https://github.com/ken-matsui/dotfiles/commit/4f438b8bb55d74d1e0b214facefb2a47de5d4f63"
+        },
+        "date": 1797998418721,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Neovim Total Average Startup Time",
+            "value": 7.9022,
             "unit": "msec"
           }
         ]

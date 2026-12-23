@@ -44,27 +44,11 @@
     "clangd-lsp@claude-plugins-official": true,
     "claude-security@claude-plugins-official": true,
     "lua-lsp@claude-plugins-official": true,
-    "ponytail@ponytail": true,
     "rust-analyzer-lsp@claude-plugins-official": true,
     "security-guidance@claude-plugins-official": true,
     "typescript-lsp@claude-plugins-official": true,
     "legal@synced": false,
     "cc-plugin-telemetry@builtin": false
-  },
-  "pluginConfigs": {
-    "ponytail@ponytail": {
-      "options": {
-        "ledger": false
-      }
-    }
-  },
-  "extraKnownMarketplaces": {
-    "ponytail": {
-      "source": {
-        "source": "github",
-        "repo": "DietrichGebert/ponytail"
-      }
-    }
   },
   "feedbackSurveyRate": 0,
   "feedbackDrafts": "off",

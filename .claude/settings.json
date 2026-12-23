@@ -51,6 +51,13 @@
     "legal@synced": false,
     "cc-plugin-telemetry@builtin": false
   },
+  "pluginConfigs": {
+    "ponytail@ponytail": {
+      "options": {
+        "ledger": false
+      }
+    }
+  },
   "extraKnownMarketplaces": {
     "ponytail": {
       "source": {

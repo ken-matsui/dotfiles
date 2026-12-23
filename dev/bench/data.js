@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797998419587,
+  "lastUpdate": 1797998470996,
   "repoUrl": "https://github.com/ken-matsui/dotfiles",
   "entries": {
     "Neovim Benchmark": [
@@ -5770,6 +5770,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "Neovim Total Average Startup Time",
             "value": 7.9022,
+            "unit": "msec"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26405363+ken-matsui@users.noreply.github.com",
+            "name": "Ken Matsui",
+            "username": "ken-matsui"
+          },
+          "committer": {
+            "email": "26405363+ken-matsui@users.noreply.github.com",
+            "name": "Ken Matsui",
+            "username": "ken-matsui"
+          },
+          "distinct": true,
+          "id": "4533dd67b90f30a694805766c6ecb93f74ae0064",
+          "message": "claude: remove superpowers",
+          "timestamp": "2026-12-22T23:00:22-05:00",
+          "tree_id": "791afe631cc016abcae53d741fc3fd98416fb4fd",
+          "url": "https://github.com/ken-matsui/dotfiles/commit/4533dd67b90f30a694805766c6ecb93f74ae0064"
+        },
+        "date": 1797998470555,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Neovim Total Average Startup Time",
+            "value": 9.2343,
             "unit": "msec"
           }
         ]

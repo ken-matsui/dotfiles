@@ -17,7 +17,7 @@
       "Edit(~/.claude/projects/*/*/subagents/**)"
     ]
   },
-  "model": "claude-mythos-5-2",
+  "model": "opus",
   "disableClaudeAiConnectors": true,
   "hooks": {
     "PreToolUse": [

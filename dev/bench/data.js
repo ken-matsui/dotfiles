@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798115146473,
+  "lastUpdate": 1798115200242,
   "repoUrl": "https://github.com/ken-matsui/dotfiles",
   "entries": {
     "Neovim Benchmark": [
@@ -5915,6 +5915,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "Neovim Total Average Startup Time",
             "value": 7.1851,
+            "unit": "msec"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26405363+ken-matsui@users.noreply.github.com",
+            "name": "Ken Matsui",
+            "username": "ken-matsui"
+          },
+          "committer": {
+            "email": "26405363+ken-matsui@users.noreply.github.com",
+            "name": "Ken Matsui",
+            "username": "ken-matsui"
+          },
+          "distinct": true,
+          "id": "e1760c4eb684f025ffc8700b24165d146ac468a2",
+          "message": "sh: source atuin env if exists",
+          "timestamp": "2026-12-24T07:25:59-05:00",
+          "tree_id": "b1c8d58f4fe745b6e6e88317a1345365cd08ef41",
+          "url": "https://github.com/ken-matsui/dotfiles/commit/e1760c4eb684f025ffc8700b24165d146ac468a2"
+        },
+        "date": 1798115199373,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Neovim Total Average Startup Time",
+            "value": 9.2478,
             "unit": "msec"
           }
         ]

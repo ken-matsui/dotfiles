@@ -1,5 +1,9 @@
 #!/usr/bin/env sh
 
+if [ -f "$HOME/.atuin/bin/env" ]; then
+  . "$HOME/.atuin/bin/env"
+fi
+
 if command_exists atuin; then
   if require_bash_or_zsh "$0"; then
     eval "$(atuin init "$SHELL_NAME" --disable-up-arrow)"

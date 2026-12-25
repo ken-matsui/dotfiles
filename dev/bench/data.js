@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798193874246,
+  "lastUpdate": 1798197857110,
   "repoUrl": "https://github.com/ken-matsui/dotfiles",
   "entries": {
     "Neovim Benchmark": [
@@ -6089,6 +6089,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "Neovim Total Average Startup Time",
             "value": 9.5584,
+            "unit": "msec"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26405363+ken-matsui@users.noreply.github.com",
+            "name": "Ken Matsui",
+            "username": "ken-matsui"
+          },
+          "committer": {
+            "email": "26405363+ken-matsui@users.noreply.github.com",
+            "name": "Ken Matsui",
+            "username": "ken-matsui"
+          },
+          "distinct": true,
+          "id": "e47369dbb18ab9af5da55ea6083422813e0a62cc",
+          "message": "linuxtr: show claude and codex panels",
+          "timestamp": "2026-12-25T06:22:47-05:00",
+          "tree_id": "b866162f016216ec4c8541d6b9694d4c450be65e",
+          "url": "https://github.com/ken-matsui/dotfiles/commit/e47369dbb18ab9af5da55ea6083422813e0a62cc"
+        },
+        "date": 1798197856108,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Neovim Total Average Startup Time",
+            "value": 7.6725,
             "unit": "msec"
           }
         ]

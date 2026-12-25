@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798193509797,
+  "lastUpdate": 1798193874246,
   "repoUrl": "https://github.com/ken-matsui/dotfiles",
   "entries": {
     "Neovim Benchmark": [
@@ -6060,6 +6060,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "Neovim Total Average Startup Time",
             "value": 6.9678,
+            "unit": "msec"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26405363+ken-matsui@users.noreply.github.com",
+            "name": "Ken Matsui",
+            "username": "ken-matsui"
+          },
+          "committer": {
+            "email": "26405363+ken-matsui@users.noreply.github.com",
+            "name": "Ken Matsui",
+            "username": "ken-matsui"
+          },
+          "distinct": true,
+          "id": "60d6c2173b8e5e48f8b5e70db00392512afef4f0",
+          "message": "linuxtr: add config.toml",
+          "timestamp": "2026-12-25T05:17:10-05:00",
+          "tree_id": "80ac4f9b9243a0f19945fdbe0c2f7877f9522230",
+          "url": "https://github.com/ken-matsui/dotfiles/commit/60d6c2173b8e5e48f8b5e70db00392512afef4f0"
+        },
+        "date": 1798193873078,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Neovim Total Average Startup Time",
+            "value": 9.5584,
             "unit": "msec"
           }
         ]

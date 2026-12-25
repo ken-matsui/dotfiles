@@ -1,3 +1,7 @@
+# The five panels, from left to right: "cpu", "gpu", "memory", "disk", "system",
+# "claude" and "codex"
+panels = ["cpu", "memory", "disk", "claude", "codex"]
+
 # 1 to 10, as in MacTR's settings
 brightness = 2
 

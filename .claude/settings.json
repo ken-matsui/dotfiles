@@ -3,6 +3,7 @@
   "syncClaudeAiPlugins": false,
   "env": {
     "CLAUDE_CODE_DISABLE_MOUSE_CLICKS": "1",
+    "CLAUDE_CODE_DISABLE_NOTIFICATION_PRESENCE_CHECK": "1",
     "CLAUDE_CODE_SUBAGENT_MODEL": "sonnet"
   },
   "attribution": {
@@ -29,6 +30,17 @@
             "command": "python3 $HOME/.claude/hooks/git-guards.py",
             "timeout": 45,
             "statusMessage": "git/gh guards"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 $HOME/.claude/hooks/push-question.py",
+            "timeout": 10
           }
         ]
       }

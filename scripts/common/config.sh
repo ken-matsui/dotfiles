@@ -23,6 +23,7 @@ ALL='
 .config/alacritty
 .config/atuin
 .config/git
+.config/linuxtr
 .config/nvim
 .config/sh
 .config/sway

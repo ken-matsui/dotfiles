@@ -1,0 +1,15 @@
+# 1 to 10, as in MacTR's settings
+brightness = 2
+
+# Set this if the picture is upside down
+upside_down = false
+
+# Seconds between frames. Each frame adds a bar to the charts, which show 60 of
+# them. MacTR offers 0.5, 1 and 2.
+interval = 1.0
+
+# Mount point of a second drive for the disk panel
+# external_disk = "/mnt/backup"
+
+# Turn the panel black at night
+# night = { from = "18:30", to = "09:00" }

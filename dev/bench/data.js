@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798166309597,
+  "lastUpdate": 1798193509797,
   "repoUrl": "https://github.com/ken-matsui/dotfiles",
   "entries": {
     "Neovim Benchmark": [
@@ -6031,6 +6031,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "Neovim Total Average Startup Time",
             "value": 6.5751,
+            "unit": "msec"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26405363+ken-matsui@users.noreply.github.com",
+            "name": "Ken Matsui",
+            "username": "ken-matsui"
+          },
+          "committer": {
+            "email": "26405363+ken-matsui@users.noreply.github.com",
+            "name": "Ken Matsui",
+            "username": "ken-matsui"
+          },
+          "distinct": true,
+          "id": "0cf0beb4483e977a1462932ce90097c3460b30c4",
+          "message": "git: use gh as credential helper",
+          "timestamp": "2026-12-25T05:05:32-05:00",
+          "tree_id": "972754fe54b7341251314ffc405193f536179571",
+          "url": "https://github.com/ken-matsui/dotfiles/commit/0cf0beb4483e977a1462932ce90097c3460b30c4"
+        },
+        "date": 1798193508900,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Neovim Total Average Startup Time",
+            "value": 6.9678,
             "unit": "msec"
           }
         ]

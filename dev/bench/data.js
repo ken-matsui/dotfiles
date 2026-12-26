@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798197857110,
+  "lastUpdate": 1798269105327,
   "repoUrl": "https://github.com/ken-matsui/dotfiles",
   "entries": {
     "Neovim Benchmark": [
@@ -6118,6 +6118,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "Neovim Total Average Startup Time",
             "value": 7.6725,
+            "unit": "msec"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26405363+ken-matsui@users.noreply.github.com",
+            "name": "Ken Matsui",
+            "username": "ken-matsui"
+          },
+          "committer": {
+            "email": "26405363+ken-matsui@users.noreply.github.com",
+            "name": "Ken Matsui",
+            "username": "ken-matsui"
+          },
+          "distinct": true,
+          "id": "40bdecf907856a2cb5f7ceb7b4a7d406b07b4cfb",
+          "message": "claude: keep the prompt cache of subagents for an hour",
+          "timestamp": "2026-12-26T02:03:49-05:00",
+          "tree_id": "2d200cf220310d4866656671bbdf50acbde0c770",
+          "url": "https://github.com/ken-matsui/dotfiles/commit/40bdecf907856a2cb5f7ceb7b4a7d406b07b4cfb"
+        },
+        "date": 1798269104416,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Neovim Total Average Startup Time",
+            "value": 7.6856,
             "unit": "msec"
           }
         ]

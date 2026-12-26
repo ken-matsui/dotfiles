@@ -19,6 +19,7 @@
     ]
   },
   "model": "opus",
+  "subagentPromptCacheTtl": "1h",
   "disableClaudeAiConnectors": true,
   "hooks": {
     "PreToolUse": [

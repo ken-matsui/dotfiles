@@ -13,7 +13,7 @@ upside_down = false
 interval = 1.0
 
 # Mount point of a second drive for the disk panel
-# external_disk = "/mnt/backup"
+external_disk = "/tmp"
 
 # Turn the panel black at night
 # night = { from = "18:30", to = "09:00" }
